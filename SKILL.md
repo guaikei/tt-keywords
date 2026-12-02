@@ -6,6 +6,11 @@ name: tt-keywords
 description: "TikTok关键词数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "TikTok关键词数据｜关键词搜索·参数·命中结果·命中字段"
+display_name_en: "TikTok Keywords"
+description_zh: "TikTok关键词数据公开数据（只读、无需登录 TikTok 账号）：按 --keyword 关键词搜索返回视频标题、发布时间、点赞、评论、分享与 author_id、author_nickname、author_follower_count 等字段；博主作品命令按 @用户名 或 sec_uid 取回作品列表；视频评论返回 user_nickname、user_sec_uid 等评论者字段；支持排序与时间窗筛选，输出结构化 JSON，可导入 Excel/BI 做选题、竞品监控与舆情分析。按量 Token 单次最多 10000 条，包月搜索/作品 ≤30、评论 ≤40，超限返回 PLAN_LIMIT。"
+description_en: "Read-only TikTok keyword public data (no login required): keyword video search returns video title, publish time, likes, comments, shares and author_id, author_nickname, author_follower_count fields; creator posts fetches post lists by @username or sec_uid; video comments return user_nickname, user_sec_uid and other commenter fields; supports sorting and time-window filters, output as structured JSON importable to Excel/BI for topic research, competitor monitoring and sentiment analysis. Metered token up to 10,000 rows per call, monthly caps 30 searches / 30 posts / 40 comments (PLAN_LIMIT)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
